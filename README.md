@@ -1,11 +1,16 @@
-"Survival turnover analysis" 
-In this analysis we are going to analyze the employee's turnover.The analysis is structured in 3 main parts:
-First,using survival analysis methods ,we are going to analyse the survival function and the OR of the differents features(KM function and cox model).
+Survival Turnover Analysis
 
-Second,  we will go trough a classification report to classificate that employee in base of the event "leaving the company" and at the end, we will extimate a logit model to predict the probability to "leave" the job to have this information in term of probability.
+In this analysis, we examine employee turnover using survival analysis techniques. The study is organized into three main sections:
 
-Last step,to reassume in simple way, we will deploy a simple streamlit app to predict,for differen time,the probability to leave the company.
+Survival Analysis:
+We begin by applying survival analysis methods to estimate the survival function and evaluate the impact of different features on employee retention. Specifically, we will use the Kaplan–Meier estimator (KM function) to visualize survival probabilities and the Cox proportional hazards model to estimate the odds ratios (OR) associated with each variable.
 
-be awere that to avoid possibles etic-related issue,we are going to select only fews of the features...
+Classification and Prediction:
+Next, we build a classification model to predict whether an employee will leave the company based on the event “leaving the company.”
+We then estimate a logistic regression model (logit model) to predict the probability of an employee leaving, providing interpretable results in terms of probability.
 
-https://tomter82-survival-turnover-analysis-finale-ot4ks1.streamlitapp.com/
+Interactive Application:
+Finally, to summarize and simplify the analysis, we will develop a Streamlit application that allows users to interactively predict — for different time horizons — the probability that an employee will leave the company.
+
+Note:
+To prevent any potential ethical concerns, we will carefully select only a limited number of non-sensitive features for analysis.
